@@ -1,8 +1,6 @@
-streamlit
-spacy
-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1.tar.gz
-
-pandas
-numpy
-scikit-learn
+streamlit==1.49.1
+spacy==3.7.2
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.2
 
